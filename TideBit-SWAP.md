@@ -5,6 +5,7 @@
 - TideBit 同時也提供借貸服務，用戶藉由抵押資產獲得資金，不需要審核、也不需要連帶保證人即可快速解決資金需求。
 
 # Centralized Solution
+- 註冊：手機門號 + KYC
 - 法幣入金：香港匯豐銀行
 - 法幣出金：香港匯豐銀行、iSunOne
 - 法幣保管：香港匯豐銀行
@@ -15,6 +16,7 @@
 - 借貸引擎：無
 
 # Decentralized Solution
+- 註冊：Metamask、WalletConnect + KYC
 - 法幣入金：無
 - 法幣出金：Crypto.com、Wirex、CAFECA Bank
 - 法幣保管：無
