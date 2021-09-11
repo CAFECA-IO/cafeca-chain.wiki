@@ -14,6 +14,7 @@
 - 加密貨幣保管：Hot/Cold Wallet
 - 交易撮合引擎：Peatio
 - 借貸引擎：無
+- 配息引擎：無
 
 # Decentralized Solution
 - 註冊：Metamask、WalletConnect + KYC
@@ -25,6 +26,7 @@
 - 加密貨幣保管：DCRM
 - 交易撮合引擎：TideBitSWAP（smart contract）
 - 借貸引擎：TideBitLending (smart contract)
+- 配息引擎：無
 
 # Persona
 - 多重國籍
