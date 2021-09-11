@@ -1,5 +1,5 @@
 # Introduce
-- TideBit SWA{ 是一個全球資產管理服務，提供用戶保管現金、加密貨幣，並可在全世界多樣性資產間進行投資。
+- TideBit SWAP 是一個全球資產管理服務，提供用戶保管現金、加密貨幣，並可在全世界多樣性資產間進行投資。
 - 你可以在這裡購買比特幣、特斯拉的股票、富蘭克林基金、東京的房地產、天山冰湖葡萄酒庄的期貨、甚至是星巴克的咖啡兌換券。
 - 托管在 TideBit 的資產會得到公正的估值，並定期發放優於一般銀行的利息。
 - TideBit 同時也提供借貸服務，用戶藉由抵押資產獲得資金，不需要審核、也不需要連帶保證人即可快速解決資金需求。
@@ -12,6 +12,7 @@
 - 加密貨幣出金：Peatio
 - 加密貨幣保管：Hot/Cold Wallet
 - 交易撮合引擎：Peatio
+- 借貸引擎：無
 
 # Decentralized Solution
 - 法幣入金：無
@@ -21,6 +22,7 @@
 - 加密貨幣出金：TideBit Bridge (AnySWAP Cross Chain Bridge)
 - 加密貨幣保管：DCRM
 - 交易撮合引擎：TideBitSWAP（smart contract）
+- 借貸引擎：TideBitLending (smart contract)
 
 # Persona
 - 多重國籍
